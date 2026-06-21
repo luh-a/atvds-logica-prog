@@ -3,7 +3,7 @@ const formDados = document.querySelector('#formulario');
 const divResultado = document.querySelector('#resultado');
 
 //Capturando o evento de submit do formulário
-formDados.addEventListener('submit', function(event) => {
+formDados.addEventListener('submit', function(event)  {
     //Evita o envio do formulário
     event.preventDefault();
 
@@ -18,4 +18,5 @@ formDados.addEventListener('submit', function(event) => {
     let media = parseFloat(num1 + num2 + num3) / parseFloat(3);
 
     //Exibindo o resultado
-    divResultado.innerHTML = `A média dos números é: ${media.toFixed(2).replace('.', ',')}`;
+    divResultado.innerHTML = `A média dos números é: ${media.toFixed(2).replace('.', ',')}`
+});
