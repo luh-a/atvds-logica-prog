@@ -1,5 +1,5 @@
 //Pegando os elementos do DOM
-const formDados = document.querySelector('#formulario');
+const formDados = document.querySelector('#formulario-media');
 const divResultado = document.querySelector('#resultado');
 
 //Capturando o evento de submit do formulário
