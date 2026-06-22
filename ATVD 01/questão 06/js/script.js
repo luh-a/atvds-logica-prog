@@ -9,7 +9,7 @@ formDados.addEventListener('submit', (evt) => {
     const form_num = new FormData(formDados)
 
     let nome = parseFloat(form_num.get('nome'))
-    let peso = parseFloat(form_num.get('peso'))
+    let peso = parseFloat(form_num.get('peso').replace('.',','))
     let altura = parseFloat(form_num.get('altura').replace('.',','))
 
     /* 

@@ -8,9 +8,9 @@ formDados.addEventListener('submit', (evt) => {
 
     const form_num = new FormData(formDados)
 
-    let lado1 = parseFloat(form_num.get('lado1'))
-    let lado2 = parseFloat(form_num.get('lado2'))
-    let lado3 = parseFloat(form_num.get('lado3'))
+    let lado1 = parseFloat(form_num.get('lado1').replace(',', '.'))
+    let lado2 = parseFloat(form_num.get('lado2').replace(',', '.'))
+    let lado3 = parseFloat(form_num.get('lado3').replace(',', '.'))
 
     /*
         Equilátero = os 3 lados são iguais
