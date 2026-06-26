@@ -18,9 +18,9 @@ formDados.addEventListener('submit', (evt) => {
         Escaleno = possui 3 lados diferentes
     */
 
-    if(lado1 === lado2 && lado2 === lado3){
+    if(lado1 == lado2 && lado2 == lado3){
         divResultado.innerHTML = `O triângulo é equilátero (apresenta todos os lados iguais)`
-    } else if(lado1 === lado2 || lado2 === lado3 || lado1 === lado3) {
+    } else if(lado1 == lado2 || lado2 == lado3 || lado1 == lado3) {
         divResultado.innerHTML = `O triângulo é isóceles (apresenta dois lados iguais)`
     } else {
         divResultado.innerHTML = `O triângulo é escaleno (apresenta todos os lados diferentes)`
