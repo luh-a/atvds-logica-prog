@@ -11,6 +11,63 @@
 
 </head>
 <body>
+    <div id="geral">
+
+        <h1> Formulário para cálculo do IPVA </h1>
+
+        <h3> Preencha os campos abaixo com os dados do veículo para o calculo: </h3>
+            <br>
+            <br>
+    
+        <form id="formulario-cadVeiculo">
+            <label for="marca"> Marca: </label>
+            <input type="text" id="marca" name="marca">
+
+            <label for="ano"> Ano de fabricação: </label>
+            <input type="number" id="ano" name="ano">
+                <br>
+                <br>
+            
+            <label for="modelo"> Modelo: </label>
+            <input type="text" id="modelo" name="modelo">
+
+            <label for="placa"> Placa do veículo: </label>
+            <input type="text" id="placa" name="placa">
+                <br>
+                <br>
+
+            <label for="valor"> Valor (R$): </label>
+            <input type="number" id="valor" name="valor">
+                <br>
+                <br>
+            
+            <label for="combustivel"> Tipo de combustível: </label>
+            
+            <input type="radio" id="gasolina" name="combustivel" value="gasolina">
+            <label for="gasolina"> Gasolina </label>
+            
+            <input type="radio" id="etanol" name="combustivel" value="etanol">
+            <label for="etanol"> Etanol </label>
+
+            <input type="radio" id="hibrido" name="combustivel" value="hibrido">
+            <label for="hibrido"> Híbrido </label>
+
+            <input type="radio" id="biocombustivel" name="combustivel" value="biocombustivel">
+            <label for="biocombustivel"> Biocombustível </label>
+
+            <input type="radio" id="eletrico" name="combustivel" value="eletrico">
+            <label for="eletrico"> Elétrico </label>
+
+            <button type="submit"> Calcular IPVA </button>
+            <button type="reset"> Limpar </button>
+
+        </form>
+
+        <div id="resultado">
+
+        </div>
+        
+    </div>
     
 </body>
 </html>
