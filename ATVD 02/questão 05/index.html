@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Questão 05 </title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 
-    <script src="script.js" defer></script>
+    <script src="js/script.js" defer></script>
 
 </head>
 <body>
     <div id="geral">
-        <h3> Ler idade, sexo e renda de pessoas participantes da pesquisa e informar a quantidade de pessoas participantes, as médias de salário do sexo masculino, quantidade de mulheres com renda entre R$1000 e R$3000 e percentual de homens e de mulheres com salário maior ou igual a R$2000. </h3>
+        <h3> Ler idade, sexo e renda de pessoas participantes da pesquisa e informar a quantidade de pessoas participantes, a média de salário do sexo masculino, a quantidade de mulheres com renda entre R$1000 e R$3000 e percentual de homens e de mulheres com salário maior ou igual a R$2000. </h3>
     
         <form id="formulario-pessoa">
             <label for="idade"> Idade: </label>
@@ -27,8 +27,9 @@
             <label for="renda"> Renda: </label>
             <input type="renda" id="renda" name="renda">
             
-            <button type="submit"> Enviar: </button>
-            <button type="reset"> Limpar: </button>
+            <button type="submit"> Enviar </button>
+            <button type="reset"> Limpar </button>
+            <button type="button" id="btn-finalizar"> Finalizar pesquisa </button>
         </form>
 
         <div id="resultado">
