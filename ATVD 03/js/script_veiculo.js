@@ -1,0 +1,16 @@
+import {calcularIPVA} from './script_calculo.js';
+
+const formVeiculo = document.querySelector('#formulario-cadVeiculo');
+const divResultado = document.querySelector('#resultado');
+
+formVeiculo.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const marca = document.querySelector('#marca').value;
+    const modelo = document.querySelector('#modelo').value;
+    const ano = parseInt(document.querySelector('#ano').value);
+    const valor = parseFloat(document.querySelector('#valor').value);
+
+    const combustivel = document.querySelector('input[name="combustivel"]:checked').value;
+
+    const resultado = calcularIPVA(valor, combustivel, ano);

@@ -1,4 +1,4 @@
-export function calcularImposto(valor, tipo, ano) {
+export function calcularImposto(valor, combustivel, ano) {
     const anoAtual = new Date().getFullYear();
     const idade = anoAtual - ano;
 
