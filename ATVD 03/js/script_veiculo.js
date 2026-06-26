@@ -23,3 +23,8 @@ formVeiculo.addEventListener('submit', function(event) {
         <p>Seguro: R$ ${resultado.seguro.toFixed(2)}</p>
         <p>IPVA: R$ ${typeof resultado.ipva === 'string' ? resultado.ipva : resultado.ipva.toFixed(2)}</p>
     `;
+
+    divResultado.appendChild(novoVeiculo);
+
+    formVeiculo.reset();
+});
