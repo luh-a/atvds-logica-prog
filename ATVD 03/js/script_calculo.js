@@ -1,4 +1,4 @@
-export function calcularImposto(valor, combustivel, ano) {
+export function calcularIPVA(valor, combustivel, ano) {
     const anoAtual = new Date().getFullYear();
     const idade = anoAtual - ano;
 
@@ -11,7 +11,7 @@ export function calcularImposto(valor, combustivel, ano) {
         ipva = "Isento";
     } else {
         const taxaIPVA = {gasolina: 0.20, etanol: 0.15, biocombustivel: 0.10, hibrido:0.08, eletrico: 0.02};
-        ipva = valor * (taxaIPVA[tipo] || 0);
+        ipva = valor * (taxaIPVA[combustivel] || 0);
     }
     
     return { idade, seguro, ipva };
